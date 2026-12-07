@@ -1,5 +1,8 @@
 # bevy_console
 
+
+## The baseline was completely human made, but now there's a lot of AI slop BTW cuz im a bum.
+
 A light weight developer console for Bevy. Shows the log output of your app and runs commands,
 using Bevy's own UI and Feathers widgets.
 
